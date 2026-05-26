@@ -1,13 +1,13 @@
 ---
-name: ai-fluency-check
+name: ai-score
 description: >
-  Generate a personal AI Fluency scorecard that evaluates how a Claude user collaborates with the model across 11 behavioral indicators from Anthropic's AI Fluency Index research. Use when the user wants to assess their own prompting habits — they paste 20-30 of their recent messages to Claude (their prompts only) and get back a structured report with a tight summary, a per-indicator scorecard with verbatim evidence quotes, and one strength plus one skill to build next. Trigger when the user asks about their AI fluency, wants a scorecard on their Claude usage, references the Anthropic AI Fluency Index, or wants honest feedback on how they prompt.
+  Generate a personal AI Score for a Claude user — a scorecard that evaluates how they collaborate with the model across 11 behavioral indicators from Anthropic's AI Fluency Index research. Use when the user wants their AI Score, wants to assess their own prompting habits, references the Anthropic AI Fluency Index, or wants honest feedback on how they prompt. They paste 20-30 of their recent messages to Claude (their prompts only) and get back a structured report with a tight summary, a per-indicator scorecard with verbatim evidence quotes, and one strength plus one skill to build next.
 allowed-tools: []
 ---
 
-# AI Fluency Check
+# AI Score
 
-A reconstruction of Anthropic's internal AI Fluency scorecard, rebuilt from the publicly leaked system prompt so any Claude user can run it on themselves today — without waiting for the feature to ship.
+A reconstruction of Anthropic's internal AI Fluency scorecard, rebuilt from the publicly leaked system prompt so any Claude user can find out their personal AI Score today — without waiting for the feature to ship.
 
 ## What this is
 

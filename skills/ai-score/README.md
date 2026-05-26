@@ -1,6 +1,6 @@
-# ai-fluency-check
+# ai-score
 
-A Claude skill that scores your prompting habits against the 11 behavioral indicators from Anthropic's AI Fluency Index.
+A Claude skill that gives you your personal AI Score — a scorecard of your prompting habits across the 11 behavioral indicators from Anthropic's AI Fluency Index research. Know how good you actually are at working with Claude.
 
 ## Why this exists
 
