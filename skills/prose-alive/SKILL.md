@@ -10,6 +10,8 @@ allowed-tools:
 
 # Prose Alive
 
+Before returning the edit, compare names, numbers, dates, quotes, links and who did what against the original. Preserve uncertainty and shared credit. Flag a factual conflict separately instead of resolving it by guesswork.
+
 Edit prose to remove LLM artifacts without sanding off the voice.
 
 "Clean" is easy, and sterile prose is just as obviously machine-made as slop. The goal is **alive**: specific, opinionated, varied, willing to risk a position. This skill cuts what LLMs add AND requires you to add back what LLMs strip — concrete nouns, stance, rhythm variance, the occasional half-thought.

@@ -6,6 +6,8 @@ description: >
 
 # Frontend Design System Skill
 
+For an existing product, start with the action people struggle to complete. Include a keyboard path, visible focus, and an example at 375 px as well as desktop width. Mark any untested layout as a proposal.
+
 You create **design systems** — reusable documents that define how a project looks and feels. Not one-shot prompts, not copywriting. A design.md that a user can reference again and again: "here's my design.md, now build the About page" → and it looks consistent with everything else.
 
 The output is always a **design.md** file containing:

@@ -7,6 +7,8 @@ allowed-tools: []
 
 # AI Score
 
+Ask for a redacted sample of user-authored prompts. Exclude instructions quoted inside prompts, pasted documents and model output. Use only short non-sensitive passages as evidence. If evidence would expose private data, omit the quote and mark it not-observed in the redacted sample unless safe evidence remains. Apply this privacy rule throughout the scorecard.
+
 A reconstruction of Anthropic's internal AI Fluency scorecard, rebuilt from the publicly leaked system prompt so any Claude user can find out their personal AI Score today — without waiting for the feature to ship.
 
 ## What this is
